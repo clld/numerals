@@ -33,6 +33,7 @@ dependencies = [
     "clld-cognacy-plugin",
     "ete3",
     "numpy",
+    "six",
     "sqlalchemy",
     "psycopg",
 ]
