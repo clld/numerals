@@ -31,6 +31,8 @@ dependencies = [
     "clld-cognacy-plugin",
     "clld-glottologfamily-plugin",
     "clld-cognacy-plugin",
+    "ete3",
+    "numpy",
     "sqlalchemy",
     "psycopg",
 ]
@@ -43,8 +45,6 @@ initdb = [
     "clld[initdb]",
     "csvw",
     "simplepybtex",
-    "ete3",
-    "numpy",
     "pyglottolog",
     "pyconcepticon",
 ]
