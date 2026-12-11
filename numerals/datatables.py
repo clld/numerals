@@ -190,8 +190,8 @@ class NumeralContributions(Contributions):
 
 class Varieties(Languages):
     def base_query(self, query):
-        return query.distinct().join(Variety.family, isouter=True)\
-            .join(*Variety.identifiers.attr, isouter=True)
+        return query.distinct().join(Variety.family, isouter=True)
+            #.join(*Variety.identifiers.attr, isouter=True)
 
     def col_defs(self):
         return [
@@ -288,8 +288,7 @@ class Datapoints(Values):
                 joinedload(Value.valueset).joinedload(ValueSet.contribution),
                 joinedload(Value.domainelement),
             )
-        else:
-            return query
+        return query
 
     def get_options(self):
         opts = super(Values, self).get_options()

@@ -33,7 +33,7 @@ def get_variety_links(request=None, context=None, idtype='glottocode', **kw):
 
     if getattr(context, idtype, False):
         q = DBSession.query(Language.id, Language.name)\
-            .join(LanguageIdentifier, Identifier)\
+            .join(LanguageIdentifier).join(Identifier)\
             .filter(Identifier.name == getattr(context, idtype),
                     Identifier.type == IType,
                     Language.id != context.id).distinct().all()
